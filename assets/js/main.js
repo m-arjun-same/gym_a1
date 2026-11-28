@@ -52,17 +52,26 @@
   /* ---------- Mobile menu ---------- */
   var toggle = $('#menuToggle'), mMenu = $('#mobileMenu');
   if (toggle && mMenu) {
+    function closeMenu() {
+      mMenu.classList.remove('open');
+      document.body.classList.remove('menu-open');
+      toggle.textContent = '[+]';
+      toggle.setAttribute('aria-expanded', 'false');
+    }
     toggle.addEventListener('click', function () {
       var open = mMenu.classList.toggle('open');
+      document.body.classList.toggle('menu-open', open);
       toggle.textContent = open ? '[-]' : '[+]';
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
     $$('a', mMenu).forEach(function (a) {
-      a.addEventListener('click', function () {
-        mMenu.classList.remove('open');
-        toggle.textContent = '[+]';
-        toggle.setAttribute('aria-expanded', 'false');
-      });
+      a.addEventListener('click', closeMenu);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeMenu();
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 768) closeMenu();
     });
   }
 

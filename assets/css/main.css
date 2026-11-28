@@ -1,7 +1,9 @@
 /* A1 Fitness — own-code rebuild (black #000, accent #fb5607).
-   Fluid type: 1em = 1vw on desktop, per the reference. Antonio display, Inter body. */
-@font-face{font-family:'Antonio';font-style:normal;font-weight:100 700;font-display:swap;src:url('../fonts/antonio-var.woff2') format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('../fonts/inter-var.woff2') format('woff2')}
+   Fluid type: 1em = 1vw on desktop, per the reference. Oswald display, Barlow body. */
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500 700;font-display:swap;src:url('../fonts/oswald-var.woff2') format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/barlow-400.woff2') format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/barlow-500.woff2') format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/barlow-600.woff2') format('woff2')}
 
 :root{
   --orange:#fb5607;
@@ -14,8 +16,8 @@
   --light-grey:#999;
   --muted:#6c6c6c;
   --hair:#454545;
-  --disp:'Antonio','Arial Narrow',sans-serif;
-  --body:'Inter',Helvetica,Arial,sans-serif;
+  --disp:'Oswald','Arial Narrow',sans-serif;
+  --body:'Barlow',Helvetica,Arial,sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{font-size:1vw;scroll-behavior:smooth}
@@ -27,7 +29,7 @@ address{font-style:normal}
 ::selection{background:var(--orange);color:#fff}
 
 /* ---------- type ---------- */
-.heading{font-family:var(--disp);font-weight:700;font-size:11em;line-height:94%;letter-spacing:-.06em;text-transform:uppercase;text-align:center;color:#fff}
+.heading{font-family:var(--disp);font-weight:700;font-size:11em;line-height:94%;letter-spacing:-.04em;text-transform:uppercase;text-align:center;color:#fff}
 .heading.left{text-align:left;line-height:100%}
 .heading.cta{line-height:110%}
 .heading.num{font-size:11em;white-space:nowrap;flex:none}
@@ -35,7 +37,7 @@ address{font-style:normal}
 .color{color:var(--orange)}
 .heading .color{color:var(--orange)}
 .txt-90{font-family:var(--disp);font-weight:700;font-size:4.6em;line-height:100%;letter-spacing:-.03em;text-transform:uppercase;color:#fff}
-.txt-50{font-family:var(--disp);font-weight:700;font-size:2.5em;line-height:100%;letter-spacing:-.04em;text-transform:uppercase;color:#000}
+.txt-50{font-family:var(--disp);font-weight:700;font-size:2.5em;line-height:100%;letter-spacing:-.02em;text-transform:uppercase;color:#000}
 .txt-50.white{color:#fff}
 .txt-50.map{color:var(--orange)}
 .txt-30{font-family:var(--disp);font-weight:700;font-size:1.56em;line-height:110%;letter-spacing:-.01em;text-transform:uppercase;text-align:center;color:#fff;padding:0 2em}
@@ -54,7 +56,7 @@ address{font-style:normal}
 .site-head{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.2em;transition:transform .5s ease;background:linear-gradient(#000c,transparent)}
 .site-head.hidden{transform:translateY(-110%)}
 .logo{font-family:var(--disp);font-weight:700;text-transform:uppercase;line-height:1;display:flex;align-items:baseline;gap:.35em}
-.logo-a1{color:var(--orange);font-size:2.5em;letter-spacing:-.03em}
+.logo-a1{color:var(--orange);font-size:2.5em;letter-spacing:-.02em}
 .logo-fit{color:#fff;font-size:1.4em;letter-spacing:.02em}
 .menu-pill{display:flex;gap:2.4em;background:var(--black-2);border:1px solid var(--hair);border-radius:100px;padding:1em 2.4em}
 .menu-btn{font-family:var(--disp);font-weight:700;font-size:1.1em;line-height:120%;text-transform:uppercase;color:#fff;transition:color .3s}
@@ -87,7 +89,7 @@ address{font-style:normal}
 .about-video{grid-column:span 2;overflow:hidden}
 .about-video video{width:100%;height:100%;object-fit:cover}
 .btn-circle{position:relative;display:flex;align-items:center;justify-content:center;width:19.47em;height:19.47em;border-radius:1000px;background:var(--orange);overflow:hidden;justify-self:end;margin-top:-5.5em;transition:background .3s}
-.btn-txt{position:relative;z-index:2;font-family:var(--disp);font-weight:700;font-size:2.5em;line-height:100%;letter-spacing:-.04em;text-transform:uppercase;color:#fff;transition:color .3s;text-align:center}
+.btn-txt{position:relative;z-index:2;font-family:var(--disp);font-weight:700;font-size:2.5em;line-height:100%;letter-spacing:-.02em;text-transform:uppercase;color:#fff;transition:color .3s;text-align:center}
 .btn-hover-circle{position:absolute;left:-3em;bottom:-400%;width:135%;height:400%;background:var(--black-2);border-radius:100%;transition:bottom .8s cubic-bezier(.22,1,.36,1)}
 .btn-circle:hover .btn-hover-circle{bottom:-45%}
 .btn-circle:hover .btn-txt{color:var(--orange)}
@@ -105,10 +107,10 @@ address{font-style:normal}
 .class-row{position:relative;display:grid;grid-template-columns:1.2fr .8fr 1.6fr;align-items:center;gap:1.5em;padding:1.5em 1em 2.3em;border-bottom:1px solid #222;cursor:pointer;overflow:hidden}
 .class-bg{position:absolute;inset:0;background:var(--orange);height:0;top:auto;transition:height .4s cubic-bezier(.22,1,.36,1)}
 .class-row:hover .class-bg,.class-row:focus-visible .class-bg,.class-row.open .class-bg{height:103%}
-.class-name{position:relative;z-index:2;font-family:var(--disp);font-weight:700;font-size:2.5em;line-height:100%;letter-spacing:-.04em;text-transform:uppercase;color:#fff;transition:transform .4s}
+.class-name{position:relative;z-index:2;font-family:var(--disp);font-weight:700;font-size:2.5em;line-height:100%;letter-spacing:-.02em;text-transform:uppercase;color:#fff;transition:transform .4s}
 .class-row:hover .class-name,.class-row.open .class-name{transform:translateX(4%)}
 .class-thumb{position:relative;z-index:2;width:100%;max-width:11em;height:6.5em;object-fit:cover}
-.class-meta{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr 1fr;gap:1em;opacity:0;transition:opacity .3s .1s}
+.class-meta{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:1em;opacity:0;transition:opacity .3s .1s}
 .class-row:hover .class-meta,.class-row.open .class-meta,.class-row:focus-visible .class-meta{opacity:1}
 .meta-label{display:block;font-size:.72em;letter-spacing:.08em;text-transform:uppercase;color:#ffd9c7}
 .meta-val{display:block;font-family:var(--disp);font-weight:700;font-size:1.05em;text-transform:uppercase;color:#fff;margin-top:.3em}
@@ -156,7 +158,7 @@ address{font-style:normal}
 .price-list li{font-size:.95em;line-height:150%;color:#ddd;padding:.25em 0}
 .price-card.white .price-list li{color:#333}
 .price-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:1em;margin-top:2em}
-.price-cost{font-family:var(--disp);font-weight:700;font-size:2.5em;line-height:100%;letter-spacing:-.04em;color:#fff}
+.price-cost{font-family:var(--disp);font-weight:700;font-size:2.5em;line-height:100%;letter-spacing:-.02em;color:#fff}
 .price-card.white .price-cost{color:#000}
 .price-cost span{display:block;font-family:var(--body);font-weight:400;font-size:.42em;letter-spacing:0;color:var(--light-grey);margin-top:.4em}
 .btn-price{font-family:var(--disp);font-weight:700;font-size:1.4em;text-transform:uppercase;background:var(--orange);color:#fff;padding:.7em 1em;transition:background .3s;white-space:nowrap}
@@ -205,16 +207,13 @@ address{font-style:normal}
 .foot-nav{display:flex;gap:2em}
 .foot-nav a,.foot-social{font-family:var(--disp);font-weight:700;font-size:1.1em;text-transform:uppercase;color:#fff;transition:color .3s}
 .foot-nav a:hover,.foot-social:hover{color:var(--orange)}
-.foot-giant{font-family:var(--disp);font-weight:700;font-size:11em;line-height:94%;letter-spacing:-.06em;text-transform:uppercase;text-align:center;color:#fff;margin:1.2em 0 .8em}
+.foot-giant{font-family:var(--disp);font-weight:700;font-size:11em;line-height:94%;letter-spacing:-.04em;text-transform:uppercase;text-align:center;color:#fff;margin:1.2em 0 .8em}
 .foot-bottom{display:flex;align-items:center;justify-content:space-between;gap:2em;flex-wrap:wrap;border-top:1px solid var(--hair);padding-top:1.6em;font-size:.85em;color:var(--light-grey)}
 .to-top{font-family:var(--disp);font-weight:700;font-size:1.2em;text-transform:uppercase;color:#fff}
 .to-top:hover{color:var(--orange)}
 
 /* ---------- responsive ---------- */
 @media (max-width:991px){
-  .menu-pill{display:none}
-  .join-top{display:none}
-  .menu-toggle{display:block}
   .grid-about{grid-template-columns:repeat(2,1fr);grid-auto-rows:16em}
   .grid-about .img-content.wide{grid-column:span 2}
   .about-video{grid-column:span 2}
@@ -224,42 +223,132 @@ address{font-style:normal}
   .map-layout{grid-template-columns:1fr}
   .sec-price{padding-left:1.2em;padding-right:1.2em}
 }
+@media (max-width:768px){
+  /* hamburger replaces the pill nav; header stays put so the toggle is always reachable */
+  .menu-pill{display:none}
+  .join-top{display:none}
+  .menu-toggle{display:block}
+  .site-head.hidden{transform:none}
+  body.menu-open{overflow:hidden}
+  .mobile-menu{min-height:100dvh;padding-top:7em}
+  .mobile-menu a{font-size:3em;padding:.6em 0;border-bottom:1px solid var(--hair)}
+  .mobile-menu a:last-child{border-bottom:0}
+  /* small text in px here: the 1vw fluid base would shrink it below 12px on tablets */
+  .txt-30{font-size:22px}
+  .txt-50{font-size:26px}
+  .txt-90{font-size:30px}
+  .group-title{font-size:20px}
+  .price-list li{font-size:16px}
+  .club-card address,.club-row{font-size:16px}
+  .club-label{font-size:13px}
+  .text-field{font-size:17px}
+  .foot-bottom{font-size:14px}
+  .meta-label{font-size:12px}
+  .meta-val{font-size:15px}
+  .map-link{font-size:17px}
+  .map-tag{font-size:14px}
+  .bonus-card h3{font-size:20px}
+  .bonus-card a{font-size:16px}
+  .bonus-num{font-size:16px}
+  .btn-price{font-size:18px}
+  .logo-fit{font-size:15px}
+  .menu-toggle{font-size:28px;padding:.3em .2em}
+  .price-note{font-size:18px}
+  .price-idx{font-size:18px}
+  .foot-nav a,.foot-social{font-size:18px}
+  .to-top{font-size:16px}
+  .form-error,.form-success{font-size:16px}
+  .price-cost span{font-size:12px}
+  .grid-about{grid-template-columns:repeat(2,1fr)}
+  .prices{grid-template-columns:repeat(2,1fr)}
+}
 @media (max-width:479px){
-  .heading{font-size:17.2em;text-align:right}
+  /* ---- type: readable at 390px (1em = 3.9px) — nothing under ~12px ---- */
+  .heading{font-size:13em;text-align:left}
+  .hero-h{font-size:12.5em;padding:0 4em}
   .heading.left{text-align:left}
   .heading.cta{text-align:center}
   .heading.num{font-size:11em}
   .foot-giant{font-size:11em}
   .txt-90{font-size:8em}
-  .txt-50{font-size:8em}
-  .txt-30{font-size:8em}
+  .txt-50{font-size:7em}
+  .txt-30{font-size:6.5em}
   .txt-classes{font-size:4.2em}
   .preloader-txt{font-size:15em}
+  .group-title{font-size:5em}
+  .price-idx{font-size:4.5em}
+  .price-list li{font-size:4.2em}
+  .price-note{font-size:4.5em}
+  .club-label{font-size:3.4em}
+  .club-card address,.club-row{font-size:4.2em}
+  .map-tag{font-size:3.6em}
+  .map-link{font-size:4.5em}
+  .meta-label{font-size:3.2em}
+  .meta-val{font-size:3.8em}
+  .text-field{font-size:4.4em}
+  .form-error,.form-success{font-size:4em}
+  .foot-bottom{font-size:3.8em}
+  .foot-nav a,.foot-social{font-size:4.5em}
+  .to-top{font-size:4em}
+  .bonus-num{font-size:4em}
+  .bonus-card h3{font-size:5em}
+  .bonus-card a{font-size:4em}
+  /* ---- header ---- */
+  .site-head{padding:3em 4em}
+  .logo-a1{font-size:6em}
+  .logo-fit{font-size:3.6em}
+  .menu-toggle{font-size:6.5em;padding:.4em .3em}
+  .mobile-menu{padding:20em 4em 8em}
+  .mobile-menu a{font-size:7em;padding:.7em 0}
+  /* ---- hero ---- */
+  .sec-hero{padding-top:16em}
   .hero-video{height:130em}
-  .hero-line{top:calc(9em + 8em)}
-  .site-head{padding:1.2em}
-  .sec-about{padding-top:6em}
+  .hero-line{top:calc(16em + 5.9em)}
+  /* ---- about: single column, tall photos ---- */
+  .sec-about{padding:6em 4em 4em}
+  .img-star{width:10em;height:10em}
   .grid-about{grid-template-columns:1fr;grid-auto-rows:auto;margin-top:4em}
-  .grid-about .img-content{height:16em}
+  .grid-about .img-content{height:60em}
   .grid-about .img-content.wide{grid-column:span 1}
-  .about-video{grid-column:span 1;height:16em}
-  .benefit{padding:3em 0}
+  .about-video{grid-column:span 1;height:60em}
+  .benefit{padding:8em 0}
   .btn-circle{width:55em;height:55em;margin-top:0}
   .btn-txt{font-size:8em}
-  .classes-layout{padding:0 1.2em}
-  .class-row{grid-template-columns:1fr .9fr;grid-template-rows:auto auto}
-  .class-name{font-size:8em}
-  .class-thumb{max-width:none;height:8em}
-  .class-meta{grid-column:1/-1;grid-template-columns:1fr 1fr 1fr}
+  /* ---- classes: stacked rows, thumb inline above the meta, meta always visible ---- */
+  .sec-classes{padding:6em 0 8em}
+  .classes-layout{padding:0 4em}
+  .class-row{grid-template-columns:1fr;padding:4em 0 5em}
+  .class-name{font-size:7em;order:1}
+  .class-thumb{order:2;width:100%;max-width:none;height:40em;margin-top:2em}
+  .class-meta{order:3;grid-column:1;grid-template-columns:1fr 1fr;opacity:1;margin-top:2.5em}
+  /* ---- numbers ---- */
   .sec-numbers{padding:10em 0 16em}
   .num-photo.n1{width:24em;height:14em}
   .num-photo.n2{width:18em;height:14em}
+  /* ---- bonuses: ~1.15 slides, full-width cards ---- */
+  .sec-bonuses{padding:0 4em 8em}
   .bonus-card{width:100%}
+  .bonus-card img{height:52em}
+  /* ---- pricing: stacked, wrapping bottom row ---- */
+  .sec-price{padding:4em 4em 10em}
   .prices{grid-template-columns:1fr}
-  .price-card{min-height:0}
-  .price-cost{font-size:8em}
-  .btn-price{font-size:8em}
-  .cta-photo{height:12em}
+  .price-card{min-height:0;padding:4em}
+  .price-cost{font-size:7em}
+  .price-cost span{font-size:.5em}
+  .btn-price{font-size:5em}
+  .price-bottom{flex-wrap:wrap}
+  /* ---- location: stacked ---- */
+  .sec-map{padding:4em 4em 10em}
+  .club-photo{height:55em}
+  .club-card{padding:4em}
+  /* ---- cta: full-width form, 17px fields, big tap targets ---- */
+  .sec-cta{padding:8em 4em 10em}
+  .cta-photo{height:50em}
+  .text-field{padding-bottom:1.2em;margin-bottom:2.5em}
+  .form-btn-wrap{margin-top:3em}
+  /* ---- footer: stacked ---- */
+  .sec-footer{padding:4em 4em 2em}
+  .foot-top{flex-direction:column;align-items:flex-start;gap:2em}
   .foot-nav{flex-direction:column;gap:.8em}
   .foot-bottom{flex-direction:column;align-items:flex-start}
 }

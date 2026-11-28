@@ -1,52 +1,59 @@
 # A1 Fitness (gym_a1) — asset inventory
 
-Built 2026-11-28. **All photos and videos are illustrative stock, NOT A1 Fitness's own photos**
-(A1's Instagram is login-walled; no verified A1 photos were obtainable).
-No Fit & You / London photos are used anywhere in this build.
+Updated 2026-11-28. **All photos are illustrative Pexels stock of Indian people training
+in Indian gyms — NOT A1 Fitness's own photos** (A1's Instagram is login-walled; no verified
+A1 photos were obtainable). Every photo slot was checked on a contact sheet before assignment.
+No Western stock photos remain in the build. Videos are the previous Mixkit stock (no free
+Indian gym video with a downloadable file could be obtained — Pexels video pages 403'd);
+their posters are Indian photos now.
 
 ## Photos (Pexels, free stock — verified on disk as valid JPEGs, 2026-11-28)
 
 | File | Pexels photo | What it shows | Source URL |
 |---|---|---|---|
-| hero-poster.jpg | — | Frame extracted from hero.mp4 (Mixkit) with ffmpeg | video frame |
-| about-poster.jpg | — | Frame extracted from about.mp4 (Mixkit) with ffmpeg | video frame |
-| about-1.jpg | 14289784 | Close-up of heavy dumbbells on a rack, dim gym | https://images.pexels.com/photos/14289784/pexels-photo-14289784.jpeg |
-| about-2.jpg | 29392546 | Dark gym, mirrored weight machines, neon lighting | https://images.pexels.com/photos/29392546/pexels-photo-29392546.jpeg |
-| cta-bg.jpg | 29392549 | Modern gym interior, dumbbell rack and staircase | https://images.pexels.com/photos/29392549/pexels-photo-29392549.jpeg |
-| cta-photo.jpg | 1229356 | Shirtless man doing a dumbbell curl | https://images.pexels.com/photos/1229356/pexels-photo-1229356.jpeg |
-| num-1.jpg | 39259261 | Silhouette of a man weightlifting in a dark gym | https://images.pexels.com/photos/39259261/pexels-photo-39259261.jpeg |
-| num-2.jpg | 1954524 | Treadmills in a bright gym | https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg |
-| location.jpg | 7690454 | Single dumbbell on gym floor, dramatic red lighting | https://images.pexels.com/photos/7690454/pexels-photo-7690454.jpeg |
-| bonus-1.jpg | 841130 | Barbell deadlift close-up | https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg |
-| bonus-2.jpg | 29667299 | Two muscular men posing in a dimly lit gym | https://images.pexels.com/photos/29667299/pexels-photo-29667299.jpeg |
-| bonus-3.jpg | 32695892 | Two confident women in gym sportswear | https://images.pexels.com/photos/32695892/pexels-photo-32695892.jpeg |
-| bonus-4.jpg | 903171 | Group fitness class, women with arms up | https://images.pexels.com/photos/903171/pexels-photo-903171.jpeg |
-| class-trx.jpg | 414029 | Woman on TRX straps with trainer | https://images.pexels.com/photos/414029/pexels-photo-414029.jpeg |
-| class-fly-yoga.jpg | 2827400 | Man inverted in a calisthenics move | https://images.pexels.com/photos/2827400/pexels-photo-2827400.jpeg |
-| class-cycle.jpg | 3768916 | Woman on a stationary bike | https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg |
-| class-mind-body.jpg | 2294361 | Man doing mountain climbers on a mat | https://images.pexels.com/photos/2294361/pexels-photo-2294361.jpeg |
-| class-stretching.jpg | 3076509 | Woman stretching seated on a mat | https://images.pexels.com/photos/3076509/pexels-photo-3076509.jpeg |
-| class-body-shape.jpg | 416809 | Woman training with dumbbells | https://images.pexels.com/photos/416809/pexels-photo-416809.jpeg |
-| class-yoga.jpg | 4498606 | Yoga mat and dumbbells, top view | https://images.pexels.com/photos/4498606/pexels-photo-4498606.jpeg |
-| class-pilates.jpg | 416778 | Woman doing crunches on a mat | https://images.pexels.com/photos/416778/pexels-photo-416778.jpeg |
-| class-dance-mix.jpg | 863977 | Women with resistance bands in a group class | https://images.pexels.com/photos/863977/pexels-photo-863977.jpeg |
-| class-massage.jpg | 3757942 | Woman receiving a spa massage | https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg |
-| class-swimming.jpg | 261185 | Swimming pool lanes | https://images.pexels.com/photos/261185/pexels-photo-261185.jpeg |
-| class-bath.jpg | 3865676 | Spa products flat lay | https://images.pexels.com/photos/3865676/pexels-photo-3865676.jpeg |
+| hero-poster.jpg | 31783554 | Indian man doing a dumbbell shoulder press, smiling (w=1600) | https://images.pexels.com/photos/31783554/pexels-photo-31783554.jpeg |
+| about-1.jpg | 23158705 | Indian man training with dumbbells at a rack | https://images.pexels.com/photos/23158705/pexels-photo-23158705.jpeg |
+| about-2.jpg | 40371849 | Wide Indian gym interior, modern machines (w=1600) | https://images.pexels.com/photos/40371849/pexels-photo-40371849.jpeg |
+| about-poster.jpg | 6514823 | Indian man training with battle ropes | https://images.pexels.com/photos/6514823/pexels-photo-6514823.jpeg |
+| cta-bg.jpg | 40371847 | Indian gym interior, strength machines | https://images.pexels.com/photos/40371847/pexels-photo-40371847.jpeg |
+| cta-photo.jpg | 40021606 | Indian woman deadlifting, orange top | https://images.pexels.com/photos/40021606/pexels-photo-40021606.jpeg |
+| num-1.jpg | 39214331 | Indian man doing a barbell squat | https://images.pexels.com/photos/39214331/pexels-photo-39214331.jpeg |
+| num-2.jpg | 12250460 | Row of treadmills in an Indian gym | https://images.pexels.com/photos/12250460/pexels-photo-12250460.jpeg |
+| location.jpg | 40371850 | Indian gym interior, leg machines | https://images.pexels.com/photos/40371850/pexels-photo-40371850.jpeg |
+| bonus-1.jpg | 13534122 | Indian woman powerlifting in a gym | https://images.pexels.com/photos/13534122/pexels-photo-13534122.jpeg |
+| bonus-2.jpg | 14591523 | Indian man resting on a bench, towel, smiling | https://images.pexels.com/photos/14591523/pexels-photo-14591523.jpeg |
+| bonus-3.jpg | 11661410 | Indian man with arms out in a gym, welcoming pose | https://images.pexels.com/photos/11661410/pexels-photo-11661410.jpeg |
+| bonus-4.jpg | 40105324 | Indian woman training on a bench, orange top | https://images.pexels.com/photos/40105324/pexels-photo-40105324.jpeg |
+| class-free-weights.jpg | 38537429 | Indian woman lifting dumbbells in a dim gym | https://images.pexels.com/photos/38537429/pexels-photo-38537429.jpeg |
+| class-cable.jpg | 17559311 | Indian man in a yellow tank top doing cable rows | https://images.pexels.com/photos/17559311/pexels-photo-17559311.jpeg |
+| class-squat-rack.jpg | 29259727 | Indian woman doing barbell squats at the rack | https://images.pexels.com/photos/29259727/pexels-photo-29259727.jpeg |
+| class-machines.jpg | 30672398 | Indian man training on a strength machine | https://images.pexels.com/photos/30672398/pexels-photo-30672398.jpeg |
+| class-treadmill.jpg | 6550860 | Indian woman training on a cross trainer (cardio) | https://images.pexels.com/photos/6550860/pexels-photo-6550860.jpeg |
+| class-personal-training.jpg | 6551439 | Trainer coaching a woman on a rowing machine | https://images.pexels.com/photos/6551439/pexels-photo-6551439.jpeg |
+| class-plans.jpg | 24244667 | Indian woman training with dumbbells, focused | https://images.pexels.com/photos/24244667/pexels-photo-24244667.jpeg |
+| class-goals.jpg | 5221029 | Indian man doing calisthenics in a Chandigarh gym | https://images.pexels.com/photos/5221029/pexels-photo-5221029.jpeg |
 
-All Pexels URLs were fetched with `?auto=compress&cs=tinysrgb&w=1200` (w=1920 for the reused hero/about shots). Subjects were checked on a contact sheet before assignment.
+All Pexels URLs were fetched with `?auto=compress&cs=tinysrgb&w=1200` (w=1600 for hero-poster
+and about-2). Removed 2026-11-28: the 12 old Western class photos (TRX, fly-yoga, cycle,
+mind body, stretching, body shape, yoga, pilates, dance mix, massage, swimming, bath) and
+the old about/cta/num/location/bonus photos — deleted from the repo.
 
-## Videos (Mixkit, free stock, no watermark)
+## Videos (Mixkit, free stock, no watermark — KEPT, no Indian replacement found)
 
 | File | What it shows | Source URL |
 |---|---|---|
 | hero.mp4 (720p, 4.1 MB) | Athlete lifting weights in a crossfit gym | https://assets.mixkit.co/videos/40245/40245-720.mp4 |
 | about.mp4 (720p, 1.7 MB) | Woman doing squats at the gym | https://assets.mixkit.co/videos/52116/52116-720.mp4 |
 
+Posters for both videos are now Indian photos (hero-poster, about-poster above).
+
 ## Fonts (self-hosted, Google Fonts source files)
 
-- `assets/fonts/antonio-var.woff2` — Antonio variable font (weight 100–700), Google Fonts
-- `assets/fonts/inter-var.woff2` — Inter variable font, Google Fonts
+- `assets/fonts/oswald-var.woff2` — Oswald variable font (weight 500–700), Google Fonts
+- `assets/fonts/barlow-400.woff2` — Barlow 400, Google Fonts
+- `assets/fonts/barlow-500.woff2` — Barlow 500, Google Fonts
+- `assets/fonts/barlow-600.woff2` — Barlow 600, Google Fonts
+- Removed 2026-11-28: `antonio-var.woff2`, `inter-var.woff2` (deleted from the repo)
 
 ## Vendored libraries (all local, zero runtime CDN)
 
@@ -60,4 +67,4 @@ Copied from the reference mirror's own downloaded copies (`~/workspace/fit-and-y
 
 ## Logo
 
-No logo image invented. The "A1" mark is typographic (Antonio 700, orange) in the header/footer, plus an inline-SVG data-URI favicon.
+No logo image invented. The "A1" mark is typographic (Oswald 700, orange) in the header/footer, plus an inline-SVG data-URI favicon.
