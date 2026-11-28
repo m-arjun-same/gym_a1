@@ -15,8 +15,6 @@ their posters are Indian photos now.
 | about-1.jpg | 23158705 | Indian man training with dumbbells at a rack | https://images.pexels.com/photos/23158705/pexels-photo-23158705.jpeg |
 | about-2.jpg | 5929232 | Indian man standing with a barbell on his shoulders, head mid-frame (w=1600) | https://images.pexels.com/photos/5929232/pexels-photo-5929232.jpeg |
 | about-poster.jpg | 6514823 | Indian man training with battle ropes | https://images.pexels.com/photos/6514823/pexels-photo-6514823.jpeg |
-| cta-bg.jpg | 40371847 | Indian gym interior, strength machines | https://images.pexels.com/photos/40371847/pexels-photo-40371847.jpeg |
-| cta-photo.jpg | 7674500 | Indian woman deadlifting facing camera, landscape, head + body | https://images.pexels.com/photos/7674500/pexels-photo-7674500.jpeg |
 | num-1.jpg | 39214331 | Indian man doing a barbell squat | https://images.pexels.com/photos/39214331/pexels-photo-39214331.jpeg |
 | num-2.jpg | 12250460 | Row of treadmills in an Indian gym | https://images.pexels.com/photos/12250460/pexels-photo-12250460.jpeg |
 | location.jpg | 40371850 | Indian gym interior, leg machines | https://images.pexels.com/photos/40371850/pexels-photo-40371850.jpeg |
@@ -36,10 +34,9 @@ their posters are Indian photos now.
 All Pexels URLs were fetched with `?auto=compress&cs=tinysrgb&w=1200` (w=1600 for hero-poster
 and about-2). Removed 2026-11-28: the 12 old Western class photos (TRX, fly-yoga, cycle,
 mind body, stretching, body shape, yoga, pilates, dance mix, massage, swimming, bath) and
-the old about/cta/num/location/bonus photos — deleted from the repo.
+the old about/num/location/bonus photos — deleted from the repo.
 Polish swap 2026-11-28 (probe 13:19–13:21 IST): 5 photos replaced in place, same filenames —
-about-2 (40371849, empty interior → 5929236, man with barbell), cta-photo (40021606, portrait
-deadlift whose head the wide frame cropped out → 7674500, landscape deadlift), bonus-2
+about-2 (40371849, empty interior → 5929236, man with barbell), bonus-2
 (14591523, portrait whose head the card frame cropped out → 3838705, landscape rest shot),
 class-squat-rack (29259727, rear view + another gym's logo → 13106607, front squat),
 class-plans (24244667, near-duplicate of the free-weights woman-with-dumbbells →
@@ -55,9 +52,7 @@ standing with barbell, head 29–45% down, object-position center 30%); bonus-2
 3838705 (Western man, head at the top edge) → 30165878 (Indian man on a bench,
 face in profile, object-position center 15%). Squat-rack 13106607 KEPT — it was
 already a front-facing squat with face visible; the thumb crop was the fault,
-fixed with object-position (sticky center 10%, thumb center 15%). CTA photo
-7674500 KEPT — front deadlift; head was cut 31px by the 2.37:1 frame at center,
-fixed with object-position center 10%. Global thumb rule center 12%,
+fixed with object-position (sticky center 10%, thumb center 15%). Global thumb rule center 12%,
 personal-training thumb center top, bonus-card imgs center 15%, about-video
 center 20%. Alt texts re-audited against the actual photos (18 imgs): fixed
 bonus-2, about-2, and class-goals ("Man doing calisthenics training between
@@ -92,4 +87,4 @@ Copied from the reference mirror's own downloaded copies (`~/workspace/fit-and-y
 
 ## Logo
 
-No logo image invented. The "A1" mark is typographic (Oswald 700, orange) in the header/footer, plus an inline-SVG data-URI favicon.
+No logo image invented. The "A1" mark is typographic (Oswald 700, orange) in the header, plus an inline-SVG data-URI favicon.

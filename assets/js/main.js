@@ -176,32 +176,6 @@
     });
   }
 
-  /* ---------- CTA form: front-end only ---------- */
-  var form = $('#joinForm');
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var name = form.querySelector('[name="name"]').value.trim();
-      var email = form.querySelector('[name="email"]').value.trim();
-      var phone = form.querySelector('[name="phone"]').value.replace(/\D/g, '');
-      var ok = name.length > 1 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && phone.length >= 10;
-      var err = $('#formError'), suc = $('#formSuccess');
-      if (!ok) {
-        if (err) err.hidden = false;
-        if (suc) suc.hidden = true;
-        return;
-      }
-      if (err) err.hidden = true;
-      if (suc) suc.hidden = false;
-      form.querySelectorAll('input').forEach(function (i) { i.disabled = true; });
-      var btn = form.querySelector('button[type="submit"]');
-      if (btn) btn.disabled = true;
-    });
-  }
-
-  /* ---------- Back to top ---------- */
-  var toTop = $('#toTop');
-  if (toTop) toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
 
   /* ---------- Videos: re-trigger play on any tap (low-power-mode fallback) ---------- */
   function kickVideos() {

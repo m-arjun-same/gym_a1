@@ -31,7 +31,6 @@ address{font-style:normal}
 /* ---------- type ---------- */
 .heading{font-family:var(--disp);font-weight:700;font-size:11em;line-height:94%;letter-spacing:-.04em;text-transform:uppercase;text-align:center;color:#fff}
 .heading.left{text-align:left;line-height:100%}
-.heading.cta{line-height:110%}
 .heading.num{font-size:11em;white-space:nowrap;flex:none}
 .heading.mrg{margin-top:0}
 .color{color:var(--orange)}
@@ -170,7 +169,7 @@ address{font-style:normal}
 .price-note{text-align:center;font-family:var(--disp);font-weight:700;font-size:1.6em;letter-spacing:-.02em;text-transform:uppercase;color:#fff;margin-top:4em}
 
 /* ---------- location / map ---------- */
-.sec-map{padding:1em 1.2em 7.6em} /* bottom 4em→7.6em (+69px @1919): gap card-bottom → CTA bg-photo top was ~85px, now ~154px. Done here, not sec-cta padding-top: the bg photo starts at the section top edge, so padding-top would only push the heading down, not widen this gap; heading stays ~180px from the card bottom */
+.sec-map{padding:1em 1.2em 7.6em} /* bottom 7.6em: trailing breathing room — Locations is now the last section */
 .sec-map .txt-90{margin-bottom:.3em}
 .map-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:3em;align-items:start}
 .map-panel{position:relative;width:100%;max-width:36em;justify-self:center;border-radius:50%;overflow:hidden;aspect-ratio:1;background:#0e0e0e}
@@ -186,34 +185,6 @@ address{font-style:normal}
 .club-row a:hover{color:var(--orange)}
 .map-link{display:inline-block;margin-top:1.2em;font-family:var(--disp);font-weight:700;font-size:1.3em;text-transform:uppercase;background:var(--orange);color:#fff;padding:.8em 1.2em;transition:background .3s}
 .map-link:hover{background:#fff;color:var(--orange)}
-
-/* ---------- CTA ---------- */
-.sec-cta{position:relative;padding:4em 1.2em 13.5em;overflow:hidden}
-.cta-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
-.cta-inner{position:relative;z-index:2;text-align:center}
-.heading.cta{position:relative}
-.offer{margin-top:1.4em}
-.cta-photo{width:38em;max-width:90%;height:16em;object-fit:cover;object-position:center 10%;margin:3em auto 0}
-#joinForm{max-width:34em;margin:4em auto 0;text-align:left}
-.text-field{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid #fff;padding:0 0 1em;margin-bottom:1.8em;font-family:var(--body);font-size:1em;color:#fff;outline:none}
-.text-field::placeholder{color:var(--muted)}
-.text-field:focus{border-bottom-color:var(--orange)}
-.form-btn-wrap{display:flex;justify-content:center;margin-top:2em}
-.btn-circle.form{margin-top:0;justify-self:center}
-.form-error,.form-success{margin-top:2em;text-align:center;font-size:1em;line-height:150%}
-.form-error{color:#ff8a7a}
-.form-success{color:#fff;background:#1b1b1b;border:1px solid var(--orange);padding:1.2em}
-
-/* ---------- footer ---------- */
-.sec-footer{background:var(--black-2);padding:4em 1.2em 2em}
-.foot-top{display:flex;align-items:center;justify-content:space-between;gap:2em;flex-wrap:wrap}
-.foot-nav{display:flex;gap:2em}
-.foot-nav a,.foot-social{font-family:var(--disp);font-weight:700;font-size:1.1em;text-transform:uppercase;color:#fff;transition:color .3s}
-.foot-nav a:hover,.foot-social:hover{color:var(--orange)}
-.foot-giant{font-family:var(--disp);font-weight:700;font-size:11em;line-height:94%;letter-spacing:-.04em;text-transform:uppercase;text-align:center;color:#fff;margin:.5em 0 .4em}
-.foot-bottom{display:flex;align-items:center;justify-content:space-between;gap:2em;flex-wrap:wrap;border-top:1px solid var(--hair);padding-top:1.6em;font-size:.85em;color:var(--light-grey)}
-.to-top{font-family:var(--disp);font-weight:700;font-size:1.2em;text-transform:uppercase;color:#fff}
-.to-top:hover{color:var(--orange)}
 
 /* ---------- responsive ---------- */
 @media (max-width:991px){
@@ -271,9 +242,7 @@ address{font-style:normal}
   .heading{font-size:13em;text-align:left}
   .hero-h{font-size:12.5em;padding:0 4em}
   .heading.left{text-align:left}
-  .heading.cta{text-align:center}
   .heading.num{font-size:11em}
-  .foot-giant{font-size:11em}
   .txt-90{font-size:8em}
   .txt-50{font-size:7em}
   .txt-30{font-size:6.5em}
@@ -345,14 +314,4 @@ address{font-style:normal}
   .sec-map{padding:4em 4em 10em}
   .club-photo{height:55em}
   .club-card{padding:4em}
-  /* ---- cta: full-width form, 17px fields, big tap targets ---- */
-  .sec-cta{padding:8em 4em 10em}
-  .cta-photo{height:50em}
-  .text-field{padding-bottom:1.2em;margin-bottom:2.5em}
-  .form-btn-wrap{margin-top:3em}
-  /* ---- footer: stacked ---- */
-  .sec-footer{padding:4em 4em 2em}
-  .foot-top{flex-direction:column;align-items:flex-start;gap:2em}
-  .foot-nav{flex-direction:column;gap:.8em}
-  .foot-bottom{flex-direction:column;align-items:flex-start}
 }
