@@ -157,7 +157,7 @@
       spaceBetween: 0,
       grabCursor: true,
       keyboard: { enabled: true, onlyInViewport: false },
-      navigation: { nextEl: '#bonusNext', prevEl: '#bonusPrev' },
+      /* no navigation arrows: all 4 cards visible at desktop, arrows were dead */
       breakpoints: {
         320: { slidesPerView: 1.125 },
         480: { slidesPerView: 1.5 },
