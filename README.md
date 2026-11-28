@@ -2,7 +2,7 @@
 
 - **Reference:** https://fit-and-you.webflow.io/ (spec `~/workspace/fit-and-you-spec.md` + live probe addendum)
 - **Theme:** A1 Fitness, ECIL Hyderabad — verified facts only (see `~/workspace/a1-fitness-theme.md`)
-- **Build:** `index.html` + `assets/css/main.css` + `assets/js/main.js`; vendored GSAP 3.11.3, ScrollTrigger, SplitType 0.3.4, Swiper 9.4.1; self-hosted Oswald variable + Barlow 400/500/600 woff2; zero runtime CDN
+- **Build:** `index.html` + `assets/css/main.css` + `assets/js/main.js`; vendored GSAP 3.11.3, ScrollTrigger, SplitType 0.3.4, Swiper 9.4.1; self-hosted Poppins 400/500/600/700/800 woff2; zero runtime CDN
 - **Status:** live at https://m-arjun-same.github.io/gym_a1/ (repo m-arjun-same/gym_a1)
 - **Mobile:** hamburger menu ≤768px, fully stacked 390px layout — see "Mobile" in the change log below
 

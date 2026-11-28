@@ -1,9 +1,10 @@
 /* A1 Fitness — own-code rebuild (black #000, accent #fb5607).
-   Fluid type: 1em = 1vw on desktop, per the reference. Oswald display, Barlow body. */
-@font-face{font-family:'Oswald';font-style:normal;font-weight:500 700;font-display:swap;src:url('../fonts/oswald-var.woff2') format('woff2')}
-@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/barlow-400.woff2') format('woff2')}
-@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/barlow-500.woff2') format('woff2')}
-@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/barlow-600.woff2') format('woff2')}
+   Fluid type: 1em = 1vw on desktop, per the reference. Poppins display + body. */
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/poppins-400.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/poppins-500.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/poppins-600.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/poppins-700.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url('../fonts/poppins-800.woff2') format('woff2')}
 
 :root{
   --orange:#fb5607;
@@ -16,8 +17,8 @@
   --light-grey:#999;
   --muted:#6c6c6c;
   --hair:#454545;
-  --disp:'Oswald','Arial Narrow',sans-serif;
-  --body:'Barlow',Helvetica,Arial,sans-serif;
+  --disp:'Poppins',Arial,sans-serif;
+  --body:'Poppins',Helvetica,Arial,sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{font-size:1vw;scroll-behavior:smooth}

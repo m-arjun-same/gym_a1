@@ -85,11 +85,12 @@ unused after the studio-hero change of direction.
 
 ## Fonts (self-hosted, Google Fonts source files)
 
-- `assets/fonts/oswald-var.woff2` — Oswald variable font (weight 500–700), Google Fonts
-- `assets/fonts/barlow-400.woff2` — Barlow 400, Google Fonts
-- `assets/fonts/barlow-500.woff2` — Barlow 500, Google Fonts
-- `assets/fonts/barlow-600.woff2` — Barlow 600, Google Fonts
-- Removed 2026-11-28: `antonio-var.woff2`, `inter-var.woff2` (deleted from the repo)
+- `assets/fonts/poppins-400.woff2` — Poppins 400, Google Fonts
+- `assets/fonts/poppins-500.woff2` — Poppins 500, Google Fonts
+- `assets/fonts/poppins-600.woff2` — Poppins 600, Google Fonts
+- `assets/fonts/poppins-700.woff2` — Poppins 700, Google Fonts
+- `assets/fonts/poppins-800.woff2` — Poppins 800, Google Fonts
+- Removed 2026-11-28: `antonio-var.woff2`, `inter-var.woff2`, `oswald-var.woff2`, `barlow-400.woff2`, `barlow-500.woff2`, `barlow-600.woff2` (deleted from the repo)
 
 ## Vendored libraries (all local, zero runtime CDN)
 
@@ -103,4 +104,4 @@ Copied from the reference mirror's own downloaded copies (`~/workspace/fit-and-y
 
 ## Logo
 
-No logo image invented. The "A1" mark is typographic (Oswald 700, orange) in the header, plus an inline-SVG data-URI favicon.
+No logo image invented. The "A1" mark is typographic (Poppins 700, orange) in the header, plus an inline-SVG data-URI favicon.
