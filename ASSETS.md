@@ -4,18 +4,28 @@ Updated 2026-11-28. **All photos are illustrative Pexels stock of Indian people 
 in Indian gyms — NOT A1 Fitness's own photos** (A1's Instagram is login-walled; no verified
 A1 photos were obtainable). Every photo slot was checked on a contact sheet before assignment.
 No Western stock photos remain in the build. The hero is photo-only (no hero video):
-an Indian athlete portrait + thumbnail, both Pexels, checked on a contact sheet
-2026-11-28. The about video is still the previous Mixkit stock (an Indian gym video
+two AI-GENERATED images made from buddy's SpaceAge reference (exact rebuild 2026-11-28),
+checked visually before assignment. The about video is still the previous Mixkit stock (an Indian gym video
 WAS found and downloaded for the full-bleed hero plan — Pexels 32115659, Gaurav Kumar
 deadlifts — but the hero was rebuilt as a still studio hero per buddy's reference
 image, so the video file was deleted, not shipped).
+
+## Photos — hero (AI-generated from the SpaceAge reference, 2026-11-28)
+
+| File | What it shows | Source |
+|---|---|---|
+| hero-athlete-exact.webp | Indian man in a red/white futuristic athletic outfit, dark studio, red rim light, facing left, full body (1120×2240, 1:2) | Generated from buddy's reference image; master in ~/workspace/gym_a1-hero-assets/ |
+| hero-thumb-exact.webp | Indian man training with dumbbells, dark moody gym (1600×1600) | Generated from buddy's reference image; master in ~/workspace/gym_a1-hero-assets/ |
+
+Previous hero images (Pexels 31849597 man in mint tank, 6456021 man with dumbbells) were
+deleted 2026-11-28 when the hero was rebuilt exact as the reference.
 
 ## Photos (Pexels, free stock — verified on disk as valid JPEGs, 2026-11-28)
 
 | File | Pexels photo | What it shows | Source URL |
 |---|---|---|---|
-| hero-athlete.jpg | 31849597 | Indian man in a mint tank top standing in the gym, smiling, hands on hips (w=1400, 2:3 portrait) | https://images.pexels.com/photos/31849597/pexels-photo-31849597.jpeg |
-| hero-thumb.jpg | 6456021 | Indian man in a white t-shirt training with dumbbells (w=800) | https://images.pexels.com/photos/6456021/pexels-photo-6456021.jpeg |
+| hero-athlete-exact.webp | generated | Indian man in red/white futuristic outfit, dark studio (1120×2240) | generated from SpaceAge reference |
+| hero-thumb-exact.webp | generated | Indian man training with dumbbells, dark gym (1600×1600) | generated from SpaceAge reference |
 | about-1.jpg | 23158705 | Indian man training with dumbbells at a rack | https://images.pexels.com/photos/23158705/pexels-photo-23158705.jpeg |
 | about-2.jpg | 5929232 | Indian man standing with a barbell on his shoulders, head mid-frame (w=1600) | https://images.pexels.com/photos/5929232/pexels-photo-5929232.jpeg |
 | about-poster.jpg | 6514823 | Indian man training with battle ropes | https://images.pexels.com/photos/6514823/pexels-photo-6514823.jpeg |

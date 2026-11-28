@@ -13,4 +13,4 @@
 - **Bonus scatter translations** are the reference values at 1/10 scale — the full values would throw cards off-screen in this layout; rotations are exact.
 - **About head** slides in from the left instead of the reference's +9.3em right move, so "BEST BENEFITS" never clips at the right edge (origin defect, not reproduced).
 - **Marquee hover-pause** works (the origin's `pausd` typo bug is not reproduced).
-- **Hero** is a photo-only studio hero (Indian athlete portrait + thumbnail, Pexels) — no hero video. The about video is still a Mixkit stock clip, not A1 footage.
+- **Hero** is a photo-only studio hero exact as buddy's SpaceAge reference — AI-generated Indian man in red/white futuristic outfit (portrait) + generated dumbbell thumbnail; headline "A1 FITNESS" with tagline "WHERE CHAMPIONS TRAIN." — no hero video. The about video is still a Mixkit stock clip, not A1 footage.
