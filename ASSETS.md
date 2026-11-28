@@ -10,22 +10,21 @@ WAS found and downloaded for the full-bleed hero plan — Pexels 32115659, Gaura
 deadlifts — but the hero was rebuilt as a still studio hero per buddy's reference
 image, so the video file was deleted, not shipped).
 
-## Photos — hero (AI-generated from the SpaceAge reference, 2026-11-28)
+## Photos — hero (generated from the Rockway reference, 2026-11-28)
 
 | File | What it shows | Source |
 |---|---|---|
-| hero-athlete-exact.webp | 3D CGI character: Indian man in an armored red/white futuristic suit (shoulder pads, knee armor), dark studio, red rim light, facing left, full body (1120×2240, 1:2) | Generated from buddy's reference image; master in ~/workspace/gym_a1-hero-assets/ |
-| hero-thumb-exact.webp | Indian man training with dumbbells, dark moody gym (1600×1600) | Generated from buddy's reference image; master in ~/workspace/gym_a1-hero-assets/ |
+| hero-rockway.jpg | Muscular man in a black tank top training with battle ropes in a dark gym, ropes toward camera, red neon strip lights, man center-right, full body head to feet (2048×1152, 16:9) | Generated from buddy's Rockway reference image; master in ~/workspace/gym_a1-hero-assets/ |
 
-Previous hero images (Pexels 31849597 man in mint tank, 6456021 man with dumbbells) were
-deleted 2026-11-28 when the hero was rebuilt exact as the reference.
+Previous hero images (SpaceAge 3D character hero-athlete-exact.webp + hero-thumb-exact.webp;
+before that, Pexels 31849597 man in mint tank, 6456021 man with dumbbells) were
+deleted 2026-11-28 when the hero was rebuilt exact as the Rockway reference.
 
 ## Photos (Pexels, free stock — verified on disk as valid JPEGs, 2026-11-28)
 
 | File | Pexels photo | What it shows | Source URL |
 |---|---|---|---|
-| hero-athlete-exact.webp | generated | 3D character, Indian man in armored red/white futuristic suit, dark studio (1120×2240) | generated from SpaceAge reference |
-| hero-thumb-exact.webp | generated | Indian man training with dumbbells, dark gym (1600×1600) | generated from SpaceAge reference |
+| hero-rockway.jpg | generated | Man with battle ropes, dark gym, red neon, full body (2048×1152) | generated from Rockway reference |
 | about-1.jpg | 23158705 | Indian man training with dumbbells at a rack | https://images.pexels.com/photos/23158705/pexels-photo-23158705.jpeg |
 | about-2.jpg | 5929232 | Indian man standing with a barbell on his shoulders, head mid-frame (w=1600) | https://images.pexels.com/photos/5929232/pexels-photo-5929232.jpeg |
 | about-poster.jpg | 6514823 | Indian man training with battle ropes | https://images.pexels.com/photos/6514823/pexels-photo-6514823.jpeg |
