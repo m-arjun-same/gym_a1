@@ -342,7 +342,7 @@ body.gate-locked{overflow:hidden}
   .sec-hero{height:auto;min-height:0;padding:22em 0 8em}
   .hero-shade{background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.35) 100%),linear-gradient(0deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 35%)}
   .rw-eyebrow{position:relative;z-index:2;font-size:3.4em;margin:0 4em}
-  .rw-h{position:relative;z-index:2;font-size:15vw;line-height:.9;margin:1em 4em 0}
+  .rw-h{position:relative;left:auto;right:auto;z-index:2;font-size:15vw;line-height:.9;margin:.3em 4vw 0}
   .rw-ghost{position:static;font-size:1em;line-height:.9;color:rgba(255,255,255,.30)}
   .rw-points{position:relative;z-index:2;margin:6em 4em 0}
   .rw-points p{font-size:3.4em}
