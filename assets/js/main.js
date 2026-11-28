@@ -78,7 +78,7 @@
   /* ---------- 2. SplitType random-char fade (settles readable at rest) ---------- */
   if (hasGsap && hasSplit && hasST) {
     $$('[data-split]').forEach(function (el) {
-      var split = new SplitType(el, { types: 'chars' });
+      var split = new SplitType(el, { types: 'words, chars' }); /* words wrapped so a word (e.g. HYDERABAD) never splits mid-word */
       var chars = split.chars || [];
       if (!chars.length) { el.style.opacity = 1; return; }
       el.style.opacity = 1;

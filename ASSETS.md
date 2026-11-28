@@ -13,30 +13,38 @@ their posters are Indian photos now.
 |---|---|---|---|
 | hero-poster.jpg | 31783554 | Indian man doing a dumbbell shoulder press, smiling (w=1600) | https://images.pexels.com/photos/31783554/pexels-photo-31783554.jpeg |
 | about-1.jpg | 23158705 | Indian man training with dumbbells at a rack | https://images.pexels.com/photos/23158705/pexels-photo-23158705.jpeg |
-| about-2.jpg | 40371849 | Wide Indian gym interior, modern machines (w=1600) | https://images.pexels.com/photos/40371849/pexels-photo-40371849.jpeg |
+| about-2.jpg | 5929236 | Indian man training with a barbell in a gym, landscape, head + body (w=1600) | https://images.pexels.com/photos/5929236/pexels-photo-5929236.jpeg |
 | about-poster.jpg | 6514823 | Indian man training with battle ropes | https://images.pexels.com/photos/6514823/pexels-photo-6514823.jpeg |
 | cta-bg.jpg | 40371847 | Indian gym interior, strength machines | https://images.pexels.com/photos/40371847/pexels-photo-40371847.jpeg |
-| cta-photo.jpg | 40021606 | Indian woman deadlifting, orange top | https://images.pexels.com/photos/40021606/pexels-photo-40021606.jpeg |
+| cta-photo.jpg | 7674500 | Indian woman deadlifting facing camera, landscape, head + body | https://images.pexels.com/photos/7674500/pexels-photo-7674500.jpeg |
 | num-1.jpg | 39214331 | Indian man doing a barbell squat | https://images.pexels.com/photos/39214331/pexels-photo-39214331.jpeg |
 | num-2.jpg | 12250460 | Row of treadmills in an Indian gym | https://images.pexels.com/photos/12250460/pexels-photo-12250460.jpeg |
 | location.jpg | 40371850 | Indian gym interior, leg machines | https://images.pexels.com/photos/40371850/pexels-photo-40371850.jpeg |
 | bonus-1.jpg | 13534122 | Indian woman powerlifting in a gym | https://images.pexels.com/photos/13534122/pexels-photo-13534122.jpeg |
-| bonus-2.jpg | 14591523 | Indian man resting on a bench, towel, smiling | https://images.pexels.com/photos/14591523/pexels-photo-14591523.jpeg |
+| bonus-2.jpg | 3838705 | Indian man resting on a bench in a bright gym, landscape, head + body | https://images.pexels.com/photos/3838705/pexels-photo-3838705.jpeg |
 | bonus-3.jpg | 11661410 | Indian man with arms out in a gym, welcoming pose | https://images.pexels.com/photos/11661410/pexels-photo-11661410.jpeg |
 | bonus-4.jpg | 40105324 | Indian woman training on a bench, orange top | https://images.pexels.com/photos/40105324/pexels-photo-40105324.jpeg |
 | class-free-weights.jpg | 38537429 | Indian woman lifting dumbbells in a dim gym | https://images.pexels.com/photos/38537429/pexels-photo-38537429.jpeg |
 | class-cable.jpg | 17559311 | Indian man in a yellow tank top doing cable rows | https://images.pexels.com/photos/17559311/pexels-photo-17559311.jpeg |
-| class-squat-rack.jpg | 29259727 | Indian woman doing barbell squats at the rack | https://images.pexels.com/photos/29259727/pexels-photo-29259727.jpeg |
+| class-squat-rack.jpg | 13106607 | Indian man doing a barbell squat, front view, head + body | https://images.pexels.com/photos/13106607/pexels-photo-13106607.jpeg |
 | class-machines.jpg | 30672398 | Indian man training on a strength machine | https://images.pexels.com/photos/30672398/pexels-photo-30672398.jpeg |
 | class-treadmill.jpg | 6550860 | Indian woman training on a cross trainer (cardio) | https://images.pexels.com/photos/6550860/pexels-photo-6550860.jpeg |
 | class-personal-training.jpg | 6551439 | Trainer coaching a woman on a rowing machine | https://images.pexels.com/photos/6551439/pexels-photo-6551439.jpeg |
-| class-plans.jpg | 24244667 | Indian woman training with dumbbells, focused | https://images.pexels.com/photos/24244667/pexels-photo-24244667.jpeg |
+| class-plans.jpg | 32085164 | Indian man standing with dumbbells, front view, head + body | https://images.pexels.com/photos/32085164/pexels-photo-32085164.jpeg |
 | class-goals.jpg | 5221029 | Indian man doing calisthenics in a Chandigarh gym | https://images.pexels.com/photos/5221029/pexels-photo-5221029.jpeg |
 
 All Pexels URLs were fetched with `?auto=compress&cs=tinysrgb&w=1200` (w=1600 for hero-poster
 and about-2). Removed 2026-11-28: the 12 old Western class photos (TRX, fly-yoga, cycle,
 mind body, stretching, body shape, yoga, pilates, dance mix, massage, swimming, bath) and
 the old about/cta/num/location/bonus photos — deleted from the repo.
+Polish swap 2026-11-28 (probe 13:19–13:21 IST): 5 photos replaced in place, same filenames —
+about-2 (40371849, empty interior → 5929236, man with barbell), cta-photo (40021606, portrait
+deadlift whose head the wide frame cropped out → 7674500, landscape deadlift), bonus-2
+(14591523, portrait whose head the card frame cropped out → 3838705, landscape rest shot),
+class-squat-rack (29259727, rear view + another gym's logo → 13106607, front squat),
+class-plans (24244667, near-duplicate of the free-weights woman-with-dumbbells →
+32085164, man with dumbbells). All 5 replacements visually checked on a contact sheet
+before swapping. No photo file is used by two slots.
 
 ## Videos (Mixkit, free stock, no watermark — KEPT, no Indian replacement found)
 
