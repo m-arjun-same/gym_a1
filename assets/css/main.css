@@ -147,8 +147,8 @@ address{font-style:normal}
 /* slider arrows removed: all 4 cards visible at desktop, nav was dead (both disabled) */
 
 /* ---------- pricing ---------- */
-.sec-price{padding:2em 5em 2em}
-.prices{display:grid;grid-template-columns:repeat(4,1fr);gap:2em;margin-top:3em}
+.sec-price{padding:4.1em 5em 2em} /* top 2em→4.1em (+40px @1919): gap above MEMBERSHIP heading 110–115px → ~150–155px */
+.prices{display:grid;grid-template-columns:repeat(4,1fr);gap:2em;margin-top:7.7em} /* 3em→7.7em (+90px @1919): gap heading-bottom → card tops ~58px → ~148px */
 .price-card{position:relative;background:var(--ink);border:1px solid #000;width:100%;min-height:30.8em;display:flex;flex-direction:column;padding:1.6em 1.6em 1.8em;overflow:hidden}
 .price-card.white{background:#fff;color:#000}
 .price-card .tri{position:absolute;top:0;right:0;width:0;height:0;border-style:solid;border-width:0 3.2em 3.2em 0;border-color:transparent var(--orange) transparent transparent}
@@ -170,7 +170,7 @@ address{font-style:normal}
 .price-note{text-align:center;font-family:var(--disp);font-weight:700;font-size:1.6em;letter-spacing:-.02em;text-transform:uppercase;color:#fff;margin-top:4em}
 
 /* ---------- location / map ---------- */
-.sec-map{padding:1em 1.2em 4em}
+.sec-map{padding:1em 1.2em 7.6em} /* bottom 4em→7.6em (+69px @1919): gap card-bottom → CTA bg-photo top was ~85px, now ~154px. Done here, not sec-cta padding-top: the bg photo starts at the section top edge, so padding-top would only push the heading down, not widen this gap; heading stays ~180px from the card bottom */
 .sec-map .txt-90{margin-bottom:.3em}
 .map-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:3em;align-items:start}
 .map-panel{position:relative;width:100%;max-width:36em;justify-self:center;border-radius:50%;overflow:hidden;aspect-ratio:1;background:#0e0e0e}
