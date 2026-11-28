@@ -12,7 +12,7 @@
   if (!hasGsap || !hasSplit) document.documentElement.classList.add('no-anim');
 
   /* ---------- 0. Preloader: 0 -> 100 in 3s, then collapse. Failsafe at 6s. ---------- */
-  var pre = $('#preloader'), preCount = $('#preCount'), heroLine = $('#heroLine');
+  var pre = $('#preloader'), preCount = $('#preCount'), heroSec = $('.sec-hero');
   var preDone = false;
   function finishPreloader() {
     if (preDone) return; preDone = true;
@@ -20,7 +20,7 @@
     setTimeout(function () { if (pre) pre.classList.add('collapse'); }, 600);
     setTimeout(function () {
       if (pre) pre.classList.add('gone');
-      if (heroLine) heroLine.classList.add('grown');
+      if (heroSec) heroSec.classList.add('hero-in'); /* hero mask reveal */
     }, 1400);
   }
   // Failsafe: preloader exits even if a script fails.

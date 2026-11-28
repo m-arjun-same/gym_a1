@@ -3,15 +3,19 @@
 Updated 2026-11-28. **All photos are illustrative Pexels stock of Indian people training
 in Indian gyms — NOT A1 Fitness's own photos** (A1's Instagram is login-walled; no verified
 A1 photos were obtainable). Every photo slot was checked on a contact sheet before assignment.
-No Western stock photos remain in the build. Videos are the previous Mixkit stock (no free
-Indian gym video with a downloadable file could be obtained — Pexels video pages 403'd);
-their posters are Indian photos now.
+No Western stock photos remain in the build. The hero is photo-only (no hero video):
+an Indian athlete portrait + thumbnail, both Pexels, checked on a contact sheet
+2026-11-28. The about video is still the previous Mixkit stock (an Indian gym video
+WAS found and downloaded for the full-bleed hero plan — Pexels 32115659, Gaurav Kumar
+deadlifts — but the hero was rebuilt as a still studio hero per buddy's reference
+image, so the video file was deleted, not shipped).
 
 ## Photos (Pexels, free stock — verified on disk as valid JPEGs, 2026-11-28)
 
 | File | Pexels photo | What it shows | Source URL |
 |---|---|---|---|
-| hero-poster.jpg | 31783554 | Indian man doing a dumbbell shoulder press, smiling (w=1600) | https://images.pexels.com/photos/31783554/pexels-photo-31783554.jpeg |
+| hero-athlete.jpg | 31849597 | Indian man in a mint tank top standing in the gym, smiling, hands on hips (w=1400, 2:3 portrait) | https://images.pexels.com/photos/31849597/pexels-photo-31849597.jpeg |
+| hero-thumb.jpg | 6456021 | Indian man in a white t-shirt training with dumbbells (w=800) | https://images.pexels.com/photos/6456021/pexels-photo-6456021.jpeg |
 | about-1.jpg | 23158705 | Indian man training with dumbbells at a rack | https://images.pexels.com/photos/23158705/pexels-photo-23158705.jpeg |
 | about-2.jpg | 5929232 | Indian man standing with a barbell on his shoulders, head mid-frame (w=1600) | https://images.pexels.com/photos/5929232/pexels-photo-5929232.jpeg |
 | about-poster.jpg | 6514823 | Indian man training with battle ropes | https://images.pexels.com/photos/6514823/pexels-photo-6514823.jpeg |
@@ -62,10 +66,12 @@ treadmills"); squat-rack alt was already correct. Removed: 5929236, 3838705.
 
 | File | What it shows | Source URL |
 |---|---|---|
-| hero.mp4 (720p, 4.1 MB) | Athlete lifting weights in a crossfit gym | https://assets.mixkit.co/videos/40245/40245-720.mp4 |
 | about.mp4 (720p, 1.7 MB) | Woman doing squats at the gym | https://assets.mixkit.co/videos/52116/52116-720.mp4 |
 
-Posters for both videos are now Indian photos (hero-poster, about-poster above).
+Poster for the about video is an Indian photo (about-poster above). Removed
+2026-11-28: hero.mp4 (Mixkit) + hero-poster.jpg (Pexels 31783554) — the hero is
+photo-only now; the downloaded Pexels deadlift video (32115659) was also deleted,
+unused after the studio-hero change of direction.
 
 ## Fonts (self-hosted, Google Fonts source files)
 
