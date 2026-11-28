@@ -13,7 +13,7 @@ their posters are Indian photos now.
 |---|---|---|---|
 | hero-poster.jpg | 31783554 | Indian man doing a dumbbell shoulder press, smiling (w=1600) | https://images.pexels.com/photos/31783554/pexels-photo-31783554.jpeg |
 | about-1.jpg | 23158705 | Indian man training with dumbbells at a rack | https://images.pexels.com/photos/23158705/pexels-photo-23158705.jpeg |
-| about-2.jpg | 5929236 | Indian man training with a barbell in a gym, landscape, head + body (w=1600) | https://images.pexels.com/photos/5929236/pexels-photo-5929236.jpeg |
+| about-2.jpg | 5929232 | Indian man standing with a barbell on his shoulders, head mid-frame (w=1600) | https://images.pexels.com/photos/5929232/pexels-photo-5929232.jpeg |
 | about-poster.jpg | 6514823 | Indian man training with battle ropes | https://images.pexels.com/photos/6514823/pexels-photo-6514823.jpeg |
 | cta-bg.jpg | 40371847 | Indian gym interior, strength machines | https://images.pexels.com/photos/40371847/pexels-photo-40371847.jpeg |
 | cta-photo.jpg | 7674500 | Indian woman deadlifting facing camera, landscape, head + body | https://images.pexels.com/photos/7674500/pexels-photo-7674500.jpeg |
@@ -21,7 +21,7 @@ their posters are Indian photos now.
 | num-2.jpg | 12250460 | Row of treadmills in an Indian gym | https://images.pexels.com/photos/12250460/pexels-photo-12250460.jpeg |
 | location.jpg | 40371850 | Indian gym interior, leg machines | https://images.pexels.com/photos/40371850/pexels-photo-40371850.jpeg |
 | bonus-1.jpg | 13534122 | Indian woman powerlifting in a gym | https://images.pexels.com/photos/13534122/pexels-photo-13534122.jpeg |
-| bonus-2.jpg | 3838705 | Indian man resting on a bench in a bright gym, landscape, head + body | https://images.pexels.com/photos/3838705/pexels-photo-3838705.jpeg |
+| bonus-2.jpg | 30165878 | Indian man sitting on a bench resting between sets, face in profile, head mid-frame (w=1200) | https://images.pexels.com/photos/30165878/pexels-photo-30165878.jpeg |
 | bonus-3.jpg | 11661410 | Indian man with arms out in a gym, welcoming pose | https://images.pexels.com/photos/11661410/pexels-photo-11661410.jpeg |
 | bonus-4.jpg | 40105324 | Indian woman training on a bench, orange top | https://images.pexels.com/photos/40105324/pexels-photo-40105324.jpeg |
 | class-free-weights.jpg | 38537429 | Indian woman lifting dumbbells in a dim gym | https://images.pexels.com/photos/38537429/pexels-photo-38537429.jpeg |
@@ -45,6 +45,23 @@ class-squat-rack (29259727, rear view + another gym's logo → 13106607, front s
 class-plans (24244667, near-duplicate of the free-weights woman-with-dumbbells →
 32085164, man with dumbbells). All 5 replacements visually checked on a contact sheet
 before swapping. No photo file is used by two slots.
+
+Fix round 2, 2026-11-28 (probe 13:27–13:30 IST): the headless crops were the FRAME
+cropping the photo, not (only) the wrong file — `object-fit: cover` in a mismatched
+frame cut heads off. Verified with PIL cover-crop simulation of every slot (frame
+ratio + object-position + head-survives, all 9 sims visually checked): about-2
+5929236 (man lunging, head at top edge of the 2.0:1 frame) → 5929232 (same man
+standing with barbell, head 29–45% down, object-position center 30%); bonus-2
+3838705 (Western man, head at the top edge) → 30165878 (Indian man on a bench,
+face in profile, object-position center 15%). Squat-rack 13106607 KEPT — it was
+already a front-facing squat with face visible; the thumb crop was the fault,
+fixed with object-position (sticky center 10%, thumb center 15%). CTA photo
+7674500 KEPT — front deadlift; head was cut 31px by the 2.37:1 frame at center,
+fixed with object-position center 10%. Global thumb rule center 12%,
+personal-training thumb center top, bonus-card imgs center 15%, about-video
+center 20%. Alt texts re-audited against the actual photos (18 imgs): fixed
+bonus-2, about-2, and class-goals ("Man doing calisthenics training between
+treadmills"); squat-rack alt was already correct. Removed: 5929236, 3838705.
 
 ## Videos (Mixkit, free stock, no watermark — KEPT, no Indian replacement found)
 
