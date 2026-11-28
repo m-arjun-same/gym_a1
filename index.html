@@ -7,13 +7,36 @@
 <meta name="description" content="A1 Fitness — unisex gym in ECIL, Hyderabad. Modern equipment, expert trainers. 3rd Floor above King's Palace, SP Nagar, Moula Ali. Open 5 AM–11 AM & 4 PM–10 PM.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fb5607'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-size='30' font-weight='900' text-anchor='middle' fill='%23fff'%3EA1%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-<link rel="stylesheet" href="assets/css/main.css?v=14">
+<link rel="stylesheet" href="assets/css/main.css?v=15">
 </head>
-<body id="top">
+<body id="top" class="gate-locked">
+<noscript><style>.gate{display:none!important}body.gate-locked{overflow:visible!important}</style></noscript>
 
-<!-- 0. PRELOADER -->
-<div class="preloader" id="preloader" aria-hidden="true">
-  <div class="preloader-txt"><span class="br">[</span><span id="preCount">0</span><span class="br">]</span></div>
+<!-- 0. LOADING GATE — KATEGORA-style intro: black, drifting gym-photo tiles,
+     A1 FITNESS wordmark, "Where Champions Train." + ENTER. The page sits behind
+     it; ENTER (click or Enter key) lifts the gate and reveals the hero. -->
+<div class="gate" id="gate" role="dialog" aria-label="Welcome to A1 Fitness">
+  <div class="gate-tiles" aria-hidden="true">
+    <div class="gate-tile" style="left:2%;top:6%;width:9em;filter:blur(1px);animation:gate-drift-a 26s ease-in-out -4s infinite alternate"><img src="assets/img/class-free-weights.jpg" alt=""></div>
+    <div class="gate-tile tile-mob-hide" style="left:12%;top:24%;width:6em;filter:blur(4px);animation:gate-drift-b 32s ease-in-out -10s infinite alternate"><img src="assets/img/class-cable.jpg" alt=""></div>
+    <div class="gate-tile wide" style="left:4%;top:50%;width:12em;filter:blur(0px);animation:gate-drift-c 22s ease-in-out -2s infinite alternate"><img src="assets/img/class-squat-rack.jpg" alt=""></div>
+    <div class="gate-tile tile-mob-hide" style="left:10%;top:76%;width:7em;filter:blur(6px);animation:gate-drift-a 30s ease-in-out -14s infinite alternate"><img src="assets/img/class-machines.jpg" alt=""></div>
+    <div class="gate-tile" style="left:24%;top:8%;width:5em;filter:blur(3px);animation:gate-drift-b 24s ease-in-out -6s infinite alternate"><img src="assets/img/class-treadmill.jpg" alt=""></div>
+    <div class="gate-tile" style="left:26%;top:68%;width:9em;filter:blur(2px);animation:gate-drift-c 28s ease-in-out -8s infinite alternate"><img src="assets/img/class-personal-training.jpg" alt=""></div>
+    <div class="gate-tile tile-mob-hide" style="left:38%;top:14%;width:7em;filter:blur(8px);animation:gate-drift-a 36s ease-in-out -18s infinite alternate"><img src="assets/img/class-plans.jpg" alt=""></div>
+    <div class="gate-tile tile-mob-hide" style="left:36%;top:80%;width:11em;filter:blur(1px);animation:gate-drift-b 26s ease-in-out -12s infinite alternate"><img src="assets/img/class-goals.jpg" alt=""></div>
+    <div class="gate-tile" style="left:62%;top:10%;width:8em;filter:blur(2px);animation:gate-drift-c 30s ease-in-out -5s infinite alternate"><img src="assets/img/about-1.jpg" alt=""></div>
+    <div class="gate-tile tile-mob-hide" style="left:72%;top:28%;width:6em;filter:blur(5px);animation:gate-drift-a 24s ease-in-out -9s infinite alternate"><img src="assets/img/about-2.jpg" alt=""></div>
+    <div class="gate-tile" style="left:82%;top:6%;width:10em;filter:blur(0px);animation:gate-drift-b 34s ease-in-out -16s infinite alternate"><img src="assets/img/bonus-1.jpg" alt=""></div>
+    <div class="gate-tile wide" style="left:78%;top:52%;width:12em;filter:blur(3px);animation:gate-drift-c 26s ease-in-out -3s infinite alternate"><img src="assets/img/bonus-2.jpg" alt=""></div>
+    <div class="gate-tile tile-mob-hide" style="left:64%;top:76%;width:7em;filter:blur(7px);animation:gate-drift-a 32s ease-in-out -20s infinite alternate"><img src="assets/img/bonus-3.jpg" alt=""></div>
+    <div class="gate-tile tile-mob-hide" style="left:88%;top:72%;width:6em;filter:blur(2px);animation:gate-drift-b 28s ease-in-out -7s infinite alternate"><img src="assets/img/bonus-4.jpg" alt=""></div>
+  </div>
+  <p class="gate-logo"><span class="logo-a1">A1</span><span class="logo-fit">FITNESS</span></p>
+  <div class="gate-center">
+    <p class="gate-line">Where Champions Train.</p>
+    <button class="gate-enter" id="gateEnter" type="button">ENTER</button>
+  </div>
 </div>
 
 <!-- 1. HEADER — top of page only, disappears on scroll -->
@@ -379,6 +402,6 @@
 <script src="assets/vendor/ScrollTrigger.min.js"></script>
 <script src="assets/vendor/SplitType.js"></script>
 <script src="assets/vendor/swiper-bundle.min.js"></script>
-<script src="assets/js/main.js?v=14"></script>
+<script src="assets/js/main.js?v=15"></script>
 </body>
 </html>

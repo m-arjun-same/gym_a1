@@ -1,5 +1,5 @@
 /* A1 Fitness — motion + interactions (own code).
-   Preloader count, SplitType random-char fade,
+   Loading gate (ENTER to enter), SplitType random-char fade,
    bonus scatter, marquee (CSS), Swiper bonuses, class hover, circle CTA. */
 (function () {
   'use strict';
@@ -11,33 +11,26 @@
   if (hasST) gsap.registerPlugin(ScrollTrigger);
   if (!hasGsap || !hasSplit) document.documentElement.classList.add('no-anim');
 
-  /* ---------- 0. Preloader: 0 -> 100 in 3s, then collapse. Failsafe at 6s. ---------- */
-  var pre = $('#preloader'), preCount = $('#preCount'), heroSec = $('.sec-hero');
-  var preDone = false;
-  function finishPreloader() {
-    if (preDone) return; preDone = true;
-    if (pre) { pre.classList.add('done'); }
-    setTimeout(function () { if (pre) pre.classList.add('collapse'); }, 600);
-    setTimeout(function () {
-      if (pre) pre.classList.add('gone');
-      if (heroSec) heroSec.classList.add('hero-in'); /* hero mask reveal */
-    }, 1400);
-  }
-  // Failsafe: preloader exits even if a script fails.
-  setTimeout(finishPreloader, 6000);
-  if (pre && preCount) {
-    var start = null;
-    function tick(ts) {
-      if (!start) start = ts;
-      var p = Math.min((ts - start) / 3000, 1);
-      preCount.textContent = Math.round(p * 100);
-      if (p < 1 && !preDone) requestAnimationFrame(tick);
-      else setTimeout(finishPreloader, 200);
+  /* ---------- 0. Loading gate: ENTER (click or Enter key) lifts the gate and
+     reveals the hero. NO auto-enter timer — the click is the entry. Failsafe:
+     any script error while the gate is up enters the site, so a failure can
+     never trap the user on the loader forever. ---------- */
+  var gate = $('#gate'), gateEnter = $('#gateEnter'), heroSec = $('.sec-hero');
+  var entered = false;
+  function enterSite() {
+    if (entered) return; entered = true;
+    document.body.classList.remove('gate-locked');
+    if (gate) {
+      gate.classList.add('leaving');
+      setTimeout(function () { if (gate) gate.classList.add('gone'); }, 750);
     }
-    requestAnimationFrame(tick);
-  } else {
-    finishPreloader();
+    if (heroSec) heroSec.classList.add('hero-in'); /* hero mask reveal, AFTER entry */
   }
+  try {
+    if (gateEnter) gateEnter.addEventListener('click', enterSite);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !entered) enterSite(); });
+  } catch (err) { enterSite(); }
+  window.addEventListener('error', function () { if (!entered) enterSite(); });
 
   /* ---------- 1. Header: top only, hide on scroll down ---------- */
   var head = $('#siteHead'), lastY = 0;

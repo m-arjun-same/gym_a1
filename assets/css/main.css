@@ -48,12 +48,28 @@ address{font-style:normal}
 .heading,.txt-30,.txt-50,.txt-90,.class-name,.foot-giant{overflow-wrap:normal;word-break:normal;hyphens:none}
 .word{display:inline-block;white-space:nowrap}
 
-/* ---------- preloader ---------- */
-.preloader{position:fixed;inset:0;z-index:999;background:var(--orange);display:flex;align-items:center;justify-content:center;height:100dvh;overflow:hidden}
-.preloader-txt{font-family:var(--disp);font-weight:700;font-size:12em;line-height:1;letter-spacing:-.04em;color:#fff;transition:opacity .4s ease}
-.preloader.done .preloader-txt{opacity:0}
-.preloader.collapse{height:0;transition:height .8s cubic-bezier(.22,1,.36,1)}
-.preloader.gone{display:none}
+/* ---------- loading gate: KATEGORA-style intro (black) ----------
+   Fixed black screen; gym-photo tiles drift slowly at different depths
+   (blur/size/duration vary); A1 FITNESS wordmark top centre; centre line
+   "Where Champions Train." + ENTER pill. The page sits behind it; ENTER
+   (click or Enter key) lifts the gate and reveals the hero. No auto-enter. */
+.gate{position:fixed;inset:0;z-index:999;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity .7s ease,transform .7s ease,visibility .7s}
+.gate.leaving{opacity:0;transform:translateY(-4%);visibility:hidden}
+.gate.gone{display:none}
+body.gate-locked{overflow:hidden}
+.gate-tiles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.gate-tile{position:absolute;aspect-ratio:4/3;overflow:hidden;border-radius:.3em;opacity:.85}
+.gate-tile img{width:100%;height:100%;object-fit:cover}
+@keyframes gate-drift-a{from{transform:translate(0,0)}to{transform:translate(1.4em,.9em)}}
+@keyframes gate-drift-b{from{transform:translate(0,0)}to{transform:translate(-1.6em,1.1em)}}
+@keyframes gate-drift-c{from{transform:translate(0,0)}to{transform:translate(.8em,-1.3em)}}
+.gate-logo{position:absolute;top:2.4em;left:50%;transform:translateX(-50%);z-index:2;display:flex;align-items:baseline;gap:.35em;line-height:1}
+.gate-logo .logo-a1{font-size:2.2em}
+.gate-logo .logo-fit{font-size:1.5em}
+.gate-center{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:2.4em;padding:0 1.5em;text-align:center}
+.gate-line{font-family:var(--disp);font-style:italic;font-weight:500;font-size:3.2em;line-height:1.15;color:#fff}
+.gate-enter{font-family:var(--disp);font-weight:600;font-size:.85em;letter-spacing:.32em;text-transform:uppercase;color:#fff;background:#161616;border:1px solid rgba(255,255,255,.35);border-radius:100px;padding:1.15em 2.8em .95em;cursor:pointer;transition:background .3s,border-color .3s}
+.gate-enter:hover,.gate-enter:focus-visible{background:var(--orange);border-color:var(--orange);outline:none}
 
 /* ---------- header (top only) ---------- */
 .site-head{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.2em;transition:transform .5s ease;background:linear-gradient(#000c,transparent)}
@@ -87,7 +103,11 @@ address{font-style:normal}
 .rw-mask-in{display:block;transform:translateY(112%);transition:transform .9s cubic-bezier(.22,1,.36,1)}
 .rw-mask-in + .rw-mask-in{transition-delay:.12s}
 .rw-indent{margin-left:.55em}
-.rw-ghost{position:absolute;top:8.4em;right:0;font-size:.68em;line-height:.8;letter-spacing:-.01em;color:#2e2e2e}
+.rw-ghost{position:absolute;top:1.18em;right:0;font-size:.68em;line-height:.8;letter-spacing:-.01em;color:#2e2e2e}
+/* top:1.18em = one h1 line down (161px @1919): STRONGER aligns with the YOUR line,
+   SELF below it, clear of the man's face. Was 8.4em — em resolves against the
+   ghost's own .68em font, so 8.4em put it 1151px below the h1 top, outside the
+   100vh hero and clipped by .sec-hero{overflow:hidden}: the ghost never rendered. */
 .rw-ghost span{display:block}
 .rw-points{position:absolute;z-index:2;top:53%;left:3vw;border-left:3px solid var(--orange);padding-left:1.1em}
 .rw-points p{font-family:var(--disp);font-weight:500;font-size:.82em;letter-spacing:.34em;text-transform:uppercase;color:#fff;line-height:1.9}
@@ -106,11 +126,11 @@ address{font-style:normal}
 .rw-scroll{position:absolute;z-index:2;right:.9vw;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:.9em;font-family:var(--disp);font-weight:500;font-size:.62em;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.55)}
 .rw-scroll span{writing-mode:vertical-rl}
 .rw-scroll i{width:.55em;height:.55em;border-radius:50%;border:1px solid rgba(255,255,255,.7);flex:none}
-/* hero reveal: same hook as before (.hero-in added when the preloader lifts) */
-.rw-eyebrow,.rw-points,.rw-explore,.rw-stats,.rw-cards,.rw-scroll,.rw-ghost{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+/* hero reveal: same hook as before (.hero-in added when the user clicks ENTER) */
+.rw-eyebrow,.rw-points,.rw-explore,.rw-stats,.rw-cards,.rw-scroll{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+/* .rw-ghost is NOT in the fade group: it renders on first paint, never gated on JS */
 .sec-hero.hero-in .rw-mask-in{transform:translateY(0)}
 .sec-hero.hero-in .rw-eyebrow{opacity:1;transform:none;transition-delay:.15s}
-.sec-hero.hero-in .rw-ghost{opacity:1;transform:none;transition-delay:.25s}
 .sec-hero.hero-in .rw-points{opacity:1;transform:none;transition-delay:.4s}
 .sec-hero.hero-in .rw-explore{opacity:1;transform:none;transition-delay:.5s}
 .sec-hero.hero-in .rw-stats{opacity:1;transform:none;transition-delay:.6s}
@@ -118,7 +138,7 @@ address{font-style:normal}
 .sec-hero.hero-in .rw-scroll{opacity:1;transform:none;transition-delay:.8s}
 /* no-anim fallback: the hero must never stay hidden */
 .no-anim .rw-mask-in{transform:none}
-.no-anim .rw-eyebrow,.no-anim .rw-points,.no-anim .rw-explore,.no-anim .rw-stats,.no-anim .rw-cards,.no-anim .rw-scroll,.no-anim .rw-ghost{opacity:1;transform:none}
+.no-anim .rw-eyebrow,.no-anim .rw-points,.no-anim .rw-explore,.no-anim .rw-stats,.no-anim .rw-cards,.no-anim .rw-scroll{opacity:1;transform:none}
 
 /* ---------- about ---------- */
 .sec-about{padding:8em 1.2em 4em;overflow:hidden}
@@ -286,7 +306,13 @@ address{font-style:normal}
   .txt-50{font-size:7em}
   .txt-30{font-size:6.5em}
   .txt-classes{font-size:4.2em}
-  .preloader-txt{font-size:15em}
+  /* ---- loading gate: fewer/smaller tiles, centre text scales, big tappable ENTER ---- */
+  .gate-tiles .tile-mob-hide{display:none}
+  .gate-tile{width:24vw!important;height:auto}
+  .gate-tile.wide{width:32vw!important}
+  .gate-logo{top:6em}
+  .gate-line{font-size:7.5vw}
+  .gate-enter{font-size:4em;padding:1.2em 3em 1em;min-height:3.4em}
   .group-title{font-size:5em}
   .price-idx{font-size:4.5em}
   .price-list li{font-size:4.2em}
